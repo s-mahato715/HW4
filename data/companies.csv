@@ -1,5 +1,5 @@
 stock_id,ticker,company_name,sec_cik,status,listing_date
-S001,MSFT,MICROSOFT CORP,789019,established,
+S001,MSFT,MICROSOFT CORP,789019,established, 
 S002,GOOGL,Alphabet Inc.,1652044,established,
 S003,AMZN,AMAZON COM INC,1018724,established,
 S004,NVDA,NVIDIA CORP,1045810,established,
